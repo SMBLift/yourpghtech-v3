@@ -49,7 +49,7 @@
     .film-stage{background:#000;padding-top:78px}
     .film-box{position:relative;width:100%;max-width:min(1280px,calc((100vh - 150px)*16/9));margin:0 auto;aspect-ratio:16/9;background:#000;overflow:hidden}
     .film-box video{display:block;width:100%;height:100%;background:#000}
-    .film-play{position:absolute;top:0;left:0;width:100%;height:100%;padding:0;border:0;background:linear-gradient(to top,rgba(0,0,0,.5),rgba(0,0,0,0) 45%);cursor:pointer}
+    .film-play{position:absolute;top:0;left:0;width:100%;height:100%;padding:0;border:0;background:linear-gradient(to top,rgba(0,0,0,.5),rgba(0,0,0,0) 45%),#000 url(/images/you-let-me-in-poster.jpg) center/cover no-repeat;cursor:pointer}
     .film-play[hidden]{display:none}
     .film-play-label{position:absolute;left:50%;bottom:8%;transform:translateX(-50%);display:inline-flex;align-items:center;gap:14px;padding:18px 30px;border-radius:4px;background:#3070A8;color:#fff;font:600 18px/1 'Open Sans',Arial,sans-serif;white-space:nowrap;box-shadow:0 8px 25px rgba(0,0,0,.35);transition:background .2s}
     .film-play:hover .film-play-label{background:#28608f}
@@ -60,7 +60,7 @@
     .film-copy h1{margin:0 0 14px}
     .film-copy p{max-width:620px;margin:0 auto 30px;font-size:18px;line-height:29px}
     .film-actions{display:flex;flex-wrap:wrap;justify-content:center;gap:16px}
-    .film-actions .tt_button{margin:0}
+    .film-actions .tt_button{margin:0!important}
     @media (max-width:959px){
       .film-stage{padding-top:0}
       .film-box{max-width:min(100%,calc((100vh - 90px)*16/9))}
@@ -69,7 +69,6 @@
     @media (max-width:480px){
       .film-play-label{padding:14px 22px;font-size:16px;gap:11px}
       .film-play-label svg{width:17px;height:17px}
-      .film-actions{gap:0}
       .film-actions .tt_button{width:100%;max-width:320px;display:block}
     }
   </style>
