@@ -18,3 +18,9 @@
 /video/*
   Cache-Control: public, max-age=2592000
   X-Robots-Tag: noindex
+
+/you-let-me-in
+  X-Robots-Tag: noindex, nofollow, noarchive, noimageindex
+
+/images/you-let-me-in-*
+  X-Robots-Tag: noindex
